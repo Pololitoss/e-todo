@@ -1,0 +1,35 @@
+# Node modules
+backend/node_modules/
+frontend/todo/node_modules/
+
+# Next.js build
+frontend/todo/.next/
+frontend/todo/out/
+frontend/todo/tsconfig.tsbuildinfo
+
+# autre
+
+# Images et police de tiers : ne pas publier
+frontend/todo/public/clash/**/*.png
+frontend/todo/public/clash/**/*.webp
+frontend/todo/public/clash/**/*.jpg
+frontend/todo/public/clash/**/*.ttf
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
